@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Database files
+database.db
+
+# Logs
+*.log
+
+# Build output
+dist/
